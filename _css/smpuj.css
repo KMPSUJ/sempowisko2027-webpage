@@ -540,6 +540,10 @@ a.sidebar-nav-iner-item:focus {
   height: auto;
 }
 
+.contact-section h2 {
+  margin-top: 0pt;
+}
+
 .contact-blocks {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
@@ -554,6 +558,7 @@ a.sidebar-nav-iner-item:focus {
 .contact-block {
   text-align: center;
   overflow-wrap: break-word;
+  font-size: 80%;
   padding-top: 3%;
   padding-bottom: 3%;
 }
